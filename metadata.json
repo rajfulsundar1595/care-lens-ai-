@@ -1,0 +1,6 @@
+{
+  "name": "CareLens",
+  "description": "Offline-first health and wellness tracker with medication reminders, symptom logs, local label text recognition, and general wellness guidance.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["LOCAL_HEALTH_TRACKING", "ON_DEVICE_TEXT_RECOGNITION"]
+}
